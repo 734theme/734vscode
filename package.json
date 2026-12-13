@@ -1,0 +1,17 @@
+{
+  "name": "theme-734",
+  "displayName": "734",
+  "description": "A theme designed to be as readable as possible while staying beautiful. Dark and light.",
+  "version": "0.1.0",
+  "publisher": "paulo-camacho",
+  "license": "MIT",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "scripts": { "build": "node build.mjs" },
+  "contributes": {
+    "themes": [
+      { "label": "734", "uiTheme": "vs-dark", "path": "./themes/734-dark.json" },
+      { "label": "734 Light", "uiTheme": "vs", "path": "./themes/734-light.json" }
+    ]
+  }
+}
