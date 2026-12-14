@@ -5,13 +5,16 @@
   "version": "0.1.0",
   "publisher": "paulo-camacho",
   "license": "MIT",
+  "icon": "images/icon.png",
+  "repository": { "type": "git", "url": "https://github.com/734theme/734vscode" },
+  "galleryBanner": { "color": "#0d0d0d", "theme": "dark" },
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
   "scripts": { "build": "node build.mjs" },
   "contributes": {
     "themes": [
-      { "label": "734", "uiTheme": "vs-dark", "path": "./themes/734-dark.json" },
-      { "label": "734 Light", "uiTheme": "vs", "path": "./themes/734-light.json" }
+      { "label": "734", "uiTheme": "vs-dark", "path": "./themes/734dark.json" },
+      { "label": "734light", "uiTheme": "vs", "path": "./themes/734light.json" }
     ]
   }
 }

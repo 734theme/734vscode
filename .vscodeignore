@@ -1,0 +1,5 @@
+sample/**
+scripts/**
+build.mjs
+.gitignore
+**/*.vsix

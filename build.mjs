@@ -1,5 +1,5 @@
-// Generates themes/734-dark.json and themes/734-light.json from the 734 palettes.
-// Palette values mirror 734_neovim/lua/theme734/palettes.lua — edit here, then `node build.mjs`.
+// Generates themes/734dark.json and themes/734light.json from the 734 palettes.
+// Palette values mirror 734neovim/lua/theme734/palettes.lua — edit here, then `node build.mjs`.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const palettes = {
@@ -532,7 +532,7 @@ for (const [variant, c] of Object.entries(palettes)) {
   const dark = variant === "dark";
   const theme = {
     $schema: "vscode://schemas/color-theme",
-    name: dark ? "734" : "734 Light",
+    name: dark ? "734" : "734light",
     type: variant,
     semanticHighlighting: true,
     colors: workbench(c, dark),
@@ -542,6 +542,6 @@ for (const [variant, c] of Object.entries(palettes)) {
   for (const [k, v] of Object.entries(theme.colors)) {
     if (!/^#[0-9a-f]{6}([0-9a-f]{2})?$/i.test(v)) throw new Error(`${variant}: bad color ${k}=${v}`);
   }
-  writeFileSync(`themes/734-${variant}.json`, JSON.stringify(theme, null, 2) + "\n");
-  console.log(`themes/734-${variant}.json  ${Object.keys(theme.colors).length} ui colors`);
+  writeFileSync(`themes/734${variant}.json`, JSON.stringify(theme, null, 2) + "\n");
+  console.log(`themes/734${variant}.json  ${Object.keys(theme.colors).length} ui colors`);
 }
