@@ -17,7 +17,7 @@ a theme that is **designed** to be **as readable as possible** while staying **b
 search **734** in the extensions view, or:
 
 ```bash
-code --install-extension paulo-camacho.theme-734
+code --install-extension 734theme.734
 ```
 
 then `⌘K ⌘T` and pick **734** or **734light**.

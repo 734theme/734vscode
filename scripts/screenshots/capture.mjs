@@ -39,7 +39,7 @@ renameSync(join(tmp, "palette.ts.work"), join(work, "src/palette.ts"));
 const ext = join(tmp, "ext");
 mkdirSync(ext);
 for (const f of ["package.json", "themes", "images", "LICENSE", "README.md"]) {
-  if (existsSync(join(root, f))) cpSync(join(root, f), join(ext, "paulo-camacho.theme-734", f), { recursive: true });
+  if (existsSync(join(root, f))) cpSync(join(root, f), join(ext, "734theme.734", f), { recursive: true });
 }
 cpSync(join(here, "scene"), join(ext, "local.734-scene"), { recursive: true });
 

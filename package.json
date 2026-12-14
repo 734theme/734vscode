@@ -1,15 +1,16 @@
 {
-  "name": "theme-734",
+  "name": "734",
   "displayName": "734",
-  "description": "A theme designed to be as readable as possible while staying beautiful. Dark and light.",
-  "version": "0.1.0",
-  "publisher": "paulo-camacho",
+  "description": "readable first, beautiful always. a theme in dark and light where every text color clears wcag aa.",
+  "version": "1.0.0",
+  "publisher": "734theme",
   "license": "MIT",
   "icon": "images/icon.png",
   "repository": { "type": "git", "url": "https://github.com/734theme/734vscode" },
   "galleryBanner": { "color": "#0d0d0d", "theme": "dark" },
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
+  "keywords": ["734", "theme", "dark", "light", "accessible", "wcag"],
   "scripts": { "build": "node build.mjs" },
   "contributes": {
     "themes": [
