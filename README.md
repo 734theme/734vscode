@@ -20,8 +20,6 @@ search **734** in the extensions view, or:
 code --install-extension 734theme.734
 ```
 
-then `⌘K ⌘T` and pick **734** or **734light**.
-
 **also available for**
 
 [neovim](https://github.com/734theme/734neovim) · [obsidian](https://github.com/734theme/734obsidian)
